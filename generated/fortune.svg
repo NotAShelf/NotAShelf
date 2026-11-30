@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="325" viewBox="0 0 720 325" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="302" viewBox="0 0 720 302" role="img">
 <title>Fortune</title>
 <style>
 :root { --paper: #141713; --ink: #ded6c3; --muted: #d0c9b8; --rule: #9f9987; --faint: #666a5b; }
@@ -6,20 +6,19 @@
   :root { --paper: #f5eedf; --ink: #29271f; --muted: #645b4b; --rule: #8c7c60; --faint: #cbbd9f; }
 }
 </style>
-<rect width="720" height="325" rx="9" fill="var(--paper)"/>
-<rect x="7" y="7" width="706" height="311" rx="5" fill="none" stroke="var(--rule)" stroke-width="0.7"/>
-<rect x="11" y="11" width="698" height="303" rx="3" fill="none" stroke="var(--faint)" stroke-width="0.5"/>
+<rect width="720" height="302" rx="9" fill="var(--paper)"/>
+<rect x="7" y="7" width="706" height="288" rx="5" fill="none" stroke="var(--rule)" stroke-width="0.7"/>
+<rect x="11" y="11" width="698" height="280" rx="3" fill="none" stroke="var(--faint)" stroke-width="0.5"/>
 <text x="360" y="39" text-anchor="middle" fill="var(--ink)" font-family="Georgia, serif" font-size="24" font-variant="small-caps" letter-spacing="2">Fortune</text>
 <path d="M28 55 H332 L360 48 L388 55 H692" fill="none" stroke="var(--rule)" stroke-width="0.6"/>
 <g fill="var(--muted)" font-family="Georgia, 'Times New Roman', serif" font-size="16.5">
-<text x="28" y="82">Spread: The Chariot (reversed) / The World (reversed) / The Lovers</text>
-<text x="28" y="105">(reversed).</text>
-<text x="28" y="140">Root: Hyprkeys draws The Chariot (reversed), grounding the spread in</text>
-<text x="28" y="163">powerful and easy to use keyboard utility designed for my favorite Wayland</text>
-<text x="28" y="186">Compositor, Hyprland. Crossing: Nyx draws The World (reversed), putting</text>
-<text x="28" y="209">pressure on the first child of Chaos and also an alias for my configuration</text>
-<text x="28" y="232">for the ultimate declarative Linux distro, NixOS!. Path: sprint.nvim draws</text>
-<text x="28" y="255">The Lovers (reversed), turning the reading toward robust command runner for</text>
-<text x="28" y="278">Neovim.</text>
+<text x="28" y="82">Spread: Wheel of Fortune (reversed) / The Magician (upright) / The World</text>
+<text x="28" y="105">(upright).</text>
+<text x="28" y="140">Root: syntax-gaslighting.nvim draws Wheel of Fortune (reversed), grounding</text>
+<text x="28" y="163">the spread in gaslighting is not even a real word, you&#x27;re crazy. Crossing:</text>
+<text x="28" y="186">Schizofox draws The Magician (upright), putting pressure on privacy and</text>
+<text x="28" y="209">security oriented Firefox configuration for Home-manager. Path: mrc draws</text>
+<text x="28" y="232">The World (upright), turning the reading toward minimalistic, yet robust API</text>
+<text x="28" y="255">wrapper and remote controller for MPV, the video player.</text>
 </g>
 </svg>
