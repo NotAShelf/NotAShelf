@@ -29,21 +29,21 @@
 <line x1="22" y1="43" x2="338" y2="43" class="divider" />
 <text x="22" y="60" class="caption">Added + deleted lines · past 90 complete days</text>
 <rect x="22" y="275" width="316" height="10" rx="5" fill="var(--card-track, #21262d)" />
-<rect x="22" y="275" width="179.091" height="10" fill="#dea584" />
-<rect x="201.091" y="275" width="24.8708" height="10" fill="#555555" />
-<rect x="225.961" y="275" width="21.8545" height="10" fill="#ff1111" />
-<rect x="247.816" y="275" width="21.4602" height="10" fill="#9c4221" />
-<rect x="269.276" y="275" width="13.0422" height="10" fill="#292929" />
-<rect x="282.318" y="275" width="12.7382" height="10" fill="#3178c6" />
-<rect x="295.057" y="275" width="7.08986" height="10" fill="#083fa1" />
-<rect x="302.146" y="275" width="35.8536" height="10" fill="var(--card-muted, #8b949e)" />
-<circle cx="27" cy="80" r="3" fill="#dea584" /><text x="38" y="84" class="label">Rust</text><text x="330" y="84" text-anchor="end" class="value">56.67%</text>
-<circle cx="27" cy="104" r="3" fill="#555555" /><text x="38" y="108" class="label">C</text><text x="330" y="108" text-anchor="end" class="value">7.87%</text>
-<circle cx="27" cy="128" r="3" fill="#ff1111" /><text x="38" y="132" class="label">MiniYAML</text><text x="330" y="132" text-anchor="end" class="value">6.92%</text>
-<circle cx="27" cy="152" r="3" fill="#9c4221" /><text x="38" y="156" class="label">TOML</text><text x="330" y="156" text-anchor="end" class="value">6.79%</text>
-<circle cx="27" cy="176" r="3" fill="#292929" /><text x="38" y="180" class="label">JSON</text><text x="330" y="180" text-anchor="end" class="value">4.13%</text>
-<circle cx="27" cy="200" r="3" fill="#3178c6" /><text x="38" y="204" class="label">TypeScript</text><text x="330" y="204" text-anchor="end" class="value">4.03%</text>
-<circle cx="27" cy="224" r="3" fill="#083fa1" /><text x="38" y="228" class="label">Markdown</text><text x="330" y="228" text-anchor="end" class="value">2.24%</text>
-<circle cx="27" cy="248" r="3" fill="var(--card-muted, #8b949e)" /><text x="38" y="252" class="label">Other languages</text><text x="330" y="252" text-anchor="end" class="value">11.35%</text>
-<text x="22" y="300" class="caption">2026-09-24 – 2026-12-22 · UTC</text>
+<rect x="22" y="275" width="181.654" height="10" fill="#dea584" />
+<rect x="203.654" y="275" width="24.9502" height="10" fill="#555555" />
+<rect x="228.604" y="275" width="21.9243" height="10" fill="#ff1111" />
+<rect x="250.529" y="275" width="20.4559" height="10" fill="#9c4221" />
+<rect x="270.985" y="275" width="13.0853" height="10" fill="#292929" />
+<rect x="284.07" y="275" width="12.7789" height="10" fill="#3178c6" />
+<rect x="296.849" y="275" width="7.06217" height="10" fill="#083fa1" />
+<rect x="303.911" y="275" width="34.0891" height="10" fill="var(--card-muted, #8b949e)" />
+<circle cx="27" cy="80" r="3" fill="#dea584" /><text x="38" y="84" class="label">Rust</text><text x="330" y="84" text-anchor="end" class="value">57.49%</text>
+<circle cx="27" cy="104" r="3" fill="#555555" /><text x="38" y="108" class="label">C</text><text x="330" y="108" text-anchor="end" class="value">7.90%</text>
+<circle cx="27" cy="128" r="3" fill="#ff1111" /><text x="38" y="132" class="label">MiniYAML</text><text x="330" y="132" text-anchor="end" class="value">6.94%</text>
+<circle cx="27" cy="152" r="3" fill="#9c4221" /><text x="38" y="156" class="label">TOML</text><text x="330" y="156" text-anchor="end" class="value">6.47%</text>
+<circle cx="27" cy="176" r="3" fill="#292929" /><text x="38" y="180" class="label">JSON</text><text x="330" y="180" text-anchor="end" class="value">4.14%</text>
+<circle cx="27" cy="200" r="3" fill="#3178c6" /><text x="38" y="204" class="label">TypeScript</text><text x="330" y="204" text-anchor="end" class="value">4.04%</text>
+<circle cx="27" cy="224" r="3" fill="#083fa1" /><text x="38" y="228" class="label">Markdown</text><text x="330" y="228" text-anchor="end" class="value">2.23%</text>
+<circle cx="27" cy="248" r="3" fill="var(--card-muted, #8b949e)" /><text x="38" y="252" class="label">Other languages</text><text x="330" y="252" text-anchor="end" class="value">10.79%</text>
+<text x="22" y="300" class="caption">2026-09-25 – 2026-12-23 · UTC</text>
 </svg>
