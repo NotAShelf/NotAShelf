@@ -12,13 +12,13 @@
 <text x="360" y="39" text-anchor="middle" fill="var(--ink)" font-family="Georgia, serif" font-size="24" font-variant="small-caps" letter-spacing="2">Fortune</text>
 <path d="M28 55 H332 L360 48 L388 55 H692" fill="none" stroke="var(--rule)" stroke-width="0.6"/>
 <g fill="var(--muted)" font-family="Georgia, 'Times New Roman', serif" font-size="16.5">
-<text x="28" y="82">Spread: Strength (reversed) / The Chariot (reversed) / The Lovers</text>
-<text x="28" y="105">(reversed).</text>
-<text x="28" y="140">Root: syntax-gaslighting.nvim draws Strength (reversed), grounding the</text>
-<text x="28" y="163">spread in gaslighting is not even a real word, you&#x27;re crazy. Crossing: watt</text>
-<text x="28" y="186">draws The Chariot (reversed), putting pressure on modern CPU frequency and</text>
-<text x="28" y="209">power management utility for Linux. Path: Nyx draws The Lovers (reversed),</text>
-<text x="28" y="232">turning the reading toward the first child of Chaos and also an alias for my</text>
-<text x="28" y="255">configuration for the ultimate declarative Linux distro, NixOS!.</text>
+<text x="28" y="82">Spread: The Hierophant (upright) / Wheel of Fortune (reversed) / The</text>
+<text x="28" y="105">Magician (reversed).</text>
+<text x="28" y="140">Root: mrc draws The Hierophant (upright), grounding the spread in</text>
+<text x="28" y="163">minimalistic, yet robust API wrapper and remote controller for MPV, the</text>
+<text x="28" y="186">video player. Crossing: sprint.nvim draws Wheel of Fortune (reversed),</text>
+<text x="28" y="209">putting pressure on robust command runner for Neovim. Path: Basix draws The</text>
+<text x="28" y="232">Magician (reversed), turning the reading toward purely functional collection</text>
+<text x="28" y="255">of Base16/Base24 themes to be used with Nix.</text>
 </g>
 </svg>
